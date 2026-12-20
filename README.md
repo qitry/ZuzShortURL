@@ -237,7 +237,7 @@ After deployment, run the initial migration on first access—see the steps abov
 
 ## ⚠️ Contribution Policy Exception Notice
 
-This project is open-source under the [MIT License](LICENSE), **allowing free use, modification, distribution, and commercial applications**.  
+This project is open-source under the [MITNC-1.0 License](LICENSE), **allowing free use, modification, distribution, and commercial applications**.  
 However, **I explicitly reject all pull requests (PRs)**. Please **do not submit PRs**—they will be closed immediately.  
 If you have new ideas, open an Issue instead, and I'll consider them. For urgent bugs or security issues, email Master@Zeapi.ink.  
 You're welcome to fork and maintain your own branch, but **do not attempt to merge changes back into this repo**.  
